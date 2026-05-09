@@ -1,0 +1,6 @@
+{
+  "name": "LAN Chat & Sync",
+  "description": "A high-performance local network chat application featuring real-time messaging, secure file transfers, and persistent local history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
